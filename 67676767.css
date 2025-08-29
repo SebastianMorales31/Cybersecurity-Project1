@@ -1,0 +1,48 @@
+ body {
+	background-color: cyan;
+ 	font-family: "Times New Roman", Times, serif;
+	font-size: 12pt;
+	color:#800000;/*Dark maroon for body text */
+	text-align:center;/* Keeps paragraphs center aligned */
+}
+h1 {
+	display:inline-block; /* Shrinks width to fit text */
+	background-color: red; /* Background only around text */
+	font-size: 32pt;
+	color: black; /* Bright red text */
+	padding: 6px 12px; /* Space around the text */
+	margin: 20px auto; /* centers the h1 horizontally */
+	text-align: center; /* Centers text inside the h1 box */
+}
+h2 {
+	text-align: left; /* Keeps paragrapghs left-aligned */
+	background-color: blue */ Dark maroon for body text */
+	color: black; /* Bright red text */
+}
+img {
+	display: block; /* Makes the image act as a block element */
+	float: left; /* aligns the image to the left */
+	margin: 0 15px 15px 0; /* Adds space around the image: top right bottom left */
+}
+p {
+	background-color: White;
+	font-family: "Times New Roman", Times, serif;
+font-size: 12pt;
+	color: black;
+}
+p.shrt {
+	display: incline-block; /* Shrinks width to fit content */
+	background-color: lightblue; /* Optionl: highlight it */
+	width: 600px; /* Fixed width of container */
+	padding: 5px 10px; /* Optional spacing around text */
+	margin: 10px 0; /* vertical spacing */
+	text-align: center;
+}
+	
+.row {
+	display:flex;	/*enables horizantal layout */
+	gap: 20px;	/* Optional space between paragraphs */
+}
+li {
+	text-align: left;
+}
